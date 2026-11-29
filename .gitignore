@@ -2,3 +2,4 @@
 /.vscodecsv_files/
 csv_files/
 .DS_Store
+.vscode/settings.json
